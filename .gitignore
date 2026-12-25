@@ -13,3 +13,6 @@ Desktop.ini
 .env
 .env.local
 .env.*.local
+
+# Windows executables
+*.exe
