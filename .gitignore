@@ -1,0 +1,15 @@
+# Windows and macOS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor backups and temporary files
+*~
+*.swp
+*.swo
+~$*
+
+# Local environment settings
+.env
+.env.local
+.env.*.local
